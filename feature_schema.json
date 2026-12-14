@@ -1,0 +1,58 @@
+{
+    "Systemic Illness": {
+        "type": "category",
+        "options": [
+            "Fever",
+            "Muscle Aches and Pain",
+            "Swollen Lymph Nodes"
+        ]
+    },
+    "Rectal Pain": {
+        "type": "number",
+        "min": 0.0,
+        "max": 1.0,
+        "default": 0.0
+    },
+    "Sore Throat": {
+        "type": "number",
+        "min": 0.0,
+        "max": 1.0,
+        "default": 1.0
+    },
+    "Penile Oedema": {
+        "type": "number",
+        "min": 0.0,
+        "max": 1.0,
+        "default": 1.0
+    },
+    "Oral Lesions": {
+        "type": "number",
+        "min": 0.0,
+        "max": 1.0,
+        "default": 0.0
+    },
+    "Solitary Lesion": {
+        "type": "number",
+        "min": 0.0,
+        "max": 1.0,
+        "default": 1.0
+    },
+    "Swollen Tonsils": {
+        "type": "number",
+        "min": 0.0,
+        "max": 1.0,
+        "default": 1.0
+    },
+    "HIV Infection": {
+        "type": "number",
+        "min": 0.0,
+        "max": 1.0,
+        "default": 1.0
+    },
+    "Sexually Transmitted Infection": {
+        "type": "number",
+        "min": 0.0,
+        "max": 1.0,
+        "default": 0.0
+    }
+}
